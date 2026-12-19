@@ -24,4 +24,4 @@ I'm currently looking for a **Software Engineering** or **UI/UX Design internshi
 
 ### Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/muhammad-ihya-abdillah-4a6392386/) · [mihyaabdillah@gmail.com](mailto:mihyaabdillah@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ihyaabdillah) · [mihyaabdillah@gmail.com](mailto:mihyaabdillah@gmail.com)
